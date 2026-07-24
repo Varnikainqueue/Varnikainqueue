@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Varnika Mann</h1>
 <h3 align="center">A passionate frontend developer from India.</h3>
 
-- 🌱 I’m currently learning **Html,CSS,Web Development**
+- 🌱 I’m currently learning **Web Development**
 
 - 📫 How to reach me **varnika.mann15@gmail.com**
 
